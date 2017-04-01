@@ -1,0 +1,3 @@
+Poniższy link przedstawia **model danych** jaki ma zostać zastosowany w aplikacji. Wstępnie zostały zaproponowane dane które będą przechowywane w bazie danych. Dostęp do edycji ma każdy kto ma dostęp do linku. Jeżeli chcecie nanieść jakieś poprawki coś dopisać, dodajcie komentarz w miejscu w którym coś zostało zmienione.
+
+[>> MODEL DANYCH](https://docs.google.com/document/d/1IKMw6ogHVxWvzSPN0tk0LfSw4TSTGOlqgG-5On_dIss/edit?usp=sharing)
