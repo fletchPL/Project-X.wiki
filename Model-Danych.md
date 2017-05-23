@@ -5,7 +5,7 @@ Obecnie serwer nie jest wrzucony na żaden hosting ale możecie go sobie sciągn
  *  https://smarttime2017.herokuapp.com/dummyData/business - zwraca firmy
  *  https://smarttime2017.herokuapp.com/dummyData/services - zwraca usługi
  *  https://smarttime2017.herokuapp.com/dummyData/users - zwraca uzytkownikow
- *  https://smarttime2017.herokuapp.com/dummyData/reservation- zwraca rezerwacje
+ *  https://smarttime2017.herokuapp.com/dummyData/reservation - zwraca rezerwacje
 
 
 Gdyby nie było danych to wejdz na:
